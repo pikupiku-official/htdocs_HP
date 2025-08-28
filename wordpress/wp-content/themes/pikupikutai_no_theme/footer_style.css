@@ -1,217 +1,220 @@
-	.mediaViewInfo {
-		--web-view-name: HOME;
-		--web-view-id: HOME;
-		--web-scale-on-resize: true;
-		--web-enable-deep-linking: true;
-	}
-	:root {
-		--web-view-ids: HOME;
-	}
-	* {
-		margin: 0;
-		padding: 0;
-		box-sizing: border-box;
-		border: none;
-	}
-	#HOME {
-		position: absolute;
-		width: 1920px;
-		height: 4312px;
-		overflow: hidden;
-		cursor: pointer;
-		--web-view-name: HOME;
-		--web-view-id: HOME;
-		--web-scale-on-resize: true;
-		--web-enable-deep-linking: true;
-	}
-	@keyframes slide-right {
-	
-		0% {
-			transform: translateX(-100%);
-		}
-	
-	}
-	@keyframes fadein {
-	
-		0% {
-			opacity: 0;
-		}
-		100% {
-			opacity: 1;
-		}
-	
-	}
-	@keyframes slide-left {
-	
-		0% {
-			transform: translateX(100%);
-		}
-	
-	}
+/* 基本スタイル */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    border: none;
+}
 
-	#aan {
-		position: absolute;
-		width: 1920px;
-		height: 626px;
-		left: 0px;
-		top: 3684px;
-		overflow: visible;
-	}
+:root {
+    --web-view-ids: HOME;
+}
 
-	#aao {
-		fill: rgba(255,255,255,1);
-	}
-	.aao {
-		overflow: visible;
-		position: absolute;
-		width: 1920px;
-		height: 626px;
-		left: 0px;
-		top: 0px;
-		transform: matrix(1,0,0,1,0,0);
-	}
-	#aap {
-		position: absolute;
-		width: 1403.761px;
-		height: 450px;
-		left: 228px;
-		top: 129px;
-		overflow: visible;
-	}
-	#aaq {
-		position: absolute;
-		width: 272.74px;
-		height: 38.862px;
-		left: 1131.021px;
-		top: 155px;
-		overflow: visible;
-	}
-	#aar {
-		position: absolute;
-		width: 38.759px;
-		height: 38.862px;
-		left: 89px;
-		top: 0px;
-		overflow: visible;
-	}
-	#aas {
-		position: absolute;
-		width: 38.759px;
-		height: 38.862px;
-		left: 0px;
-		top: 0px;
-		overflow: visible;
-	}
-	#aat {
-		position: absolute;
-		width: 54.963px;
-		height: 38.862px;
-		left: 0px;
-		top: 0px;
-		overflow: visible;
-	}
-	#aau {
-		position: absolute;
-		width: 54.963px;
-		height: 38.862px;
-		left: 0px;
-		top: 0px;
-		overflow: visible;
-	}
-	#aav {
-		fill: rgba(0,0,0,1);
-	}
-	.aav {
-		overflow: visible;
-		position: absolute;
-		width: 42.645px;
-		height: 38.862px;
-		left: 162px;
-		top: 0px;
-		transform: matrix(1,0,0,1,0,0);
-	}
-	#aaw {
-		position: absolute;
-		width: 33.74px;
-		height: 38.862px;
-		left: 239px;
-		top: 0px;
-		overflow: visible;
-	}
-	#aax {
-		position: absolute;
-		width: 33.74px;
-		height: 38.862px;
-		left: 0px;
-		top: 0px;
-		overflow: visible;
-	}
-	#aay {
-		position: absolute;
-		width: 359.021px;
-		height: 160px;
-		left: 0px;
-		top: 95px;
-		overflow: visible;
-	}
-	#aaz {
-		position: absolute;
-		width: 359.021px;
-		height: 93.883px;
-		left: 0px;
-		top: 0px;
-		overflow: visible;
-	}
-	#aba {
-		position: absolute;
-		width: 359.021px;
-		height: 93.884px;
-		left: 0px;
-		top: 0px;
-		overflow: visible;
-	}
-	#abb {
-		border: 0;
-		left: 2px;
-		top: 122px;
-		position: absolute;
-		overflow: visible;
-		width: 356px;
-		white-space: nowrap;
-		text-align: left;
-		font-family: A P-OTF Manpukumaru Min2;
-		font-style: normal;
-		font-weight: normal;
-		font-size: 34px;
-		color: rgba(0,0,0,1);
-	}
-	#abc {
-		border: 0;
-		left: 532px;
-		top: 0px;
-		position: absolute;
-		overflow: visible;
-		width: 200px;
-		white-space: nowrap;
-		text-align: left;
-		font-family: A P-OTF Manpukumaru Min2;
-		font-style: normal;
-		font-weight: normal;
-		font-size: 40px;
-		color: rgba(0,0,0,1);
-	}
-	#abd {
-		border: 0;
-		left: 766px;
-		top: 0px;
-		position: absolute;
-		overflow: visible;
-		width: 222px;
-		white-space: nowrap;
-		text-align: left;
-		font-family: A P-OTF Manpukumaru Min2;
-		font-style: normal;
-		font-weight: normal;
-		font-size: 40px;
-		color: rgba(0,0,0,1);
-	}
+.mediaViewInfo {
+    --web-view-name: HOME;
+    --web-view-id: HOME;
+    --web-scale-on-resize: true;
+    --web-enable-deep-linking: true;
+}
+
+/* アニメーション定義 */
+@keyframes fadein {
+    0% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 1;
+    }
+}
+
+/* フッターのスタイル */
+#footer {
+    position: relative;
+    width: 100%;
+    background-color: #fff;
+    padding-bottom: 40px;
+}
+
+/* 区切り線 */
+.footer_sectionline {
+    position: relative;
+    width: 100%;
+    height: 4px;
+    overflow: visible;
+}
+
+.footer_sectionline_svg {
+    display: block;
+    width: 100%;
+    height: 4px;
+}
+
+#footer_sectionline_rect {
+    fill: rgba(0,0,0,1);
+}
+
+/* フッターコンテナ */
+#footer_container {
+    display: flex;
+    position: relative;
+    width: 100%;
+    height: auto;
+    padding: 40px 15%;
+    overflow: visible;
+    align-items: flex-start;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+/* ロゴとサブタイトル */
+.footer-logo-container {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+#footer-iconPikupikutai {
+    width: 200px;
+    height: auto;
+    object-fit: contain;
+    margin-bottom: 20px;
+}
+
+.footer-subtitle {
+    font-family: "A P-OTF Manpukumaru Min2", serif;
+    font-style: normal;
+    font-weight: normal;
+    font-size: 20px;
+    color: rgba(0,0,0,1);
+}
+
+/* フッターリンク */
+.footer-links-container {
+    display: flex;
+    gap: 50px;
+}
+
+.footer-links-column {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.footer-link {
+    font-family: "A P-OTF Manpukumaru Min2", serif;
+    font-style: normal;
+    font-weight: normal;
+    font-size: 18px;
+    color: rgba(0,0,0,1);
+    cursor: pointer;
+}
+
+/* ソーシャルアイコン */
+#footer-social-icons-container {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.footer-social-icon-container {
+    display: flex;
+    height: 24px;
+    overflow: visible;
+}
+
+.footer-social-icon {
+    height: 24px;
+    object-fit: contain;
+}
+
+#footer-social-icon-twitter-path {
+    fill: rgba(0,0,0,1);
+}
+
+.footer-social-icon-twitter {
+    overflow: visible;
+    height: 24px;
+    transform: matrix(1,0,0,1,0,0);
+}
+
+/* レスポンシブデザイン */
+@media screen and (max-width: 992px) {
+    #footer_container {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    
+    .footer-links-container {
+        margin: 30px 0;
+    }
+    
+    #footer-social-icons-container {
+        margin-top: 20px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .footer-links-container {
+        flex-direction: column;
+        gap: 20px;
+    }
+    
+    .footer-links-column {
+        align-items: center;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .footer-subtitle {
+        font-size: 18px;
+    }
+    
+    .footer-link {
+        font-size: 16px;
+    }
+    
+    #footer-social-icons-container {
+        gap: 15px;
+    }
+}
+
+/* ヘッダーリンクスタイルの追加 */
+.header-links-container a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.header-link {
+    cursor: pointer;
+}
+
+.header-link a {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+/* モバイルメニューリンクスタイルの追加 */
+.slide-menu-links a {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+}
+
+/* フッターリンクスタイルの追加 */
+.footer-links-container a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.footer-link {
+    cursor: pointer;
+}
+
+/* ホバーエフェクト */
+.header-link:hover, 
+.mobile-link:hover,
+.footer-link:hover {
+    opacity: 0.8;
+}

@@ -2,7 +2,7 @@
 # This file is distributed under the same license as the Themes - Twenty Twenty-Five package.
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2024-12-18 14:31:39+0000\n"
+"PO-Revision-Date: 2025-01-03 13:50:21+0000\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -1389,6 +1389,170 @@ msgstr "タイプライターをタイプしている人の画像。"
 msgctxt "Pattern description"
 msgid "A subscriber-only section highlighting exclusive services and offerings."
 msgstr "購読者限定のサービスやオファリングを紹介する購読者専用のセクション。"
+
+#: patterns/page-cv-bio.php:47
+msgctxt "Link to a page with information about what the person is working on right now."
+msgid "Now"
+msgstr "現在"
+
+#: patterns/page-cv-bio.php:28
+msgctxt "Example heading in pattern."
+msgid "Hey,"
+msgstr "やあ、"
+
+#: patterns/media-instagram-grid.php:28
+msgctxt "Example username for social media account."
+msgid "@example"
+msgstr "@example"
+
+#: patterns/hero-podcast.php:49
+msgctxt "Button text"
+msgid "YouTube"
+msgstr "YouTube"
+
+#: patterns/hero-podcast.php:53
+msgctxt "Button text"
+msgid "Apple Podcasts"
+msgstr "Apple ポッドキャスト"
+
+#: patterns/grid-videos.php:23
+msgid "Podcast"
+msgstr "ポッドキャスト"
+
+#: patterns/event-schedule.php:20
+msgid "Agenda"
+msgstr "アジェンダ"
+
+#: patterns/cta-heading-search.php:21 patterns/hidden-search.php:14
+msgctxt "Search form label."
+msgid "Search"
+msgstr "検索"
+
+#: patterns/cta-book-locations.php:131
+msgid "United Kingdom"
+msgstr "イギリス"
+
+#: patterns/cta-book-locations.php:119
+msgid "United States"
+msgstr "アメリカ合衆国"
+
+#: patterns/cta-book-locations.php:107
+msgid "Switzerland"
+msgstr "スイス"
+
+#: patterns/cta-book-locations.php:95
+msgid "New Zealand"
+msgstr "ニュージーランド"
+
+#: patterns/cta-book-locations.php:79
+msgid "Japan"
+msgstr "日本"
+
+#: patterns/cta-book-locations.php:67
+msgid "Canada"
+msgstr "カナダ"
+
+#: patterns/cta-book-locations.php:55
+msgid "Brazil"
+msgstr "ブラジル"
+
+#: patterns/cta-book-links.php:23
+#: patterns/hero-overlapped-book-cover-with-links.php:55
+msgctxt "Example brand name."
+msgid "Amazon"
+msgstr "Amazon"
+
+#: patterns/contact-info-locations.php:41
+msgid "example@example.com"
+msgstr "example@example.com"
+
+#: patterns/contact-info-locations.php:38
+msgid "Email"
+msgstr "メール"
+
+#: patterns/contact-info-locations.php:35
+#: patterns/page-link-in-bio-heading-paragraph-links-image.php:44
+#: patterns/page-link-in-bio-with-tight-margins.php:56
+msgid "TikTok"
+msgstr "TikTok"
+
+#: patterns/contact-info-locations.php:32 patterns/footer-social.php:23
+#: patterns/page-link-in-bio-heading-paragraph-links-image.php:40
+#: patterns/page-link-in-bio-with-tight-margins.php:52
+msgctxt "Refers to the social media platform formerly known as Twitter."
+msgid "X"
+msgstr "X"
+
+#: patterns/contact-info-locations.php:29
+#: patterns/contact-info-locations.php:31 patterns/footer-social.php:20
+msgid "Social media"
+msgstr "ソーシャルメディア"
+
+#: patterns/banner-with-description-and-images-grid.php:23
+#: patterns/overlapped-images.php:37
+msgid "About Us"
+msgstr "私たちについて"
+
+#: patterns/banner-poster.php:39
+msgctxt "Example event date in pattern."
+msgid "Aug 08—10 2025"
+msgstr "Aug 08—10 2025"
+
+#: patterns/page-coming-soon.php:24
+msgid "Event"
+msgstr "イベント"
+
+#: patterns/grid-with-categories.php:64
+msgid "Sunflowers"
+msgstr "ひまわり"
+
+#: patterns/footer-columns.php:50 patterns/footer.php:57
+msgid "Shop"
+msgstr "ショップ"
+
+#: patterns/cta-book-locations.php:43
+msgid "Australia"
+msgstr "オーストラリア"
+
+#: patterns/cta-book-locations.php:47 patterns/cta-book-locations.php:59
+#: patterns/cta-book-locations.php:71 patterns/cta-book-locations.php:83
+#: patterns/cta-book-locations.php:99 patterns/cta-book-locations.php:111
+#: patterns/cta-book-locations.php:123 patterns/cta-book-locations.php:135
+msgid "Book Store"
+msgstr "書店"
+
+#: patterns/contact-info-locations.php:86
+msgid "Portland"
+msgstr "ポートランド"
+
+#: patterns/contact-info-locations.php:51
+msgid "New York"
+msgstr "ニューヨーク"
+
+#: patterns/pricing-2-col.php:18 patterns/pricing-3-col.php:23
+msgid "Pricing"
+msgstr "価格"
+
+#: patterns/post-navigation.php:17 patterns/post-navigation.php:18
+#: patterns/template-single-left-aligned-content.php:78
+#: patterns/template-single-left-aligned-content.php:79
+#: patterns/template-single-news-blog.php:95
+#: patterns/template-single-news-blog.php:96
+#: patterns/template-single-offset.php:61
+#: patterns/template-single-offset.php:62
+#: patterns/template-single-photo-blog.php:76
+#: patterns/template-single-photo-blog.php:77
+#: patterns/template-single-text-blog.php:36
+#: patterns/template-single-text-blog.php:37
+#: patterns/template-single-vertical-header-blog.php:82
+#: patterns/template-single-vertical-header-blog.php:83
+msgid "Post navigation"
+msgstr "投稿ナビゲーション"
+
+#: patterns/page-business-home.php
+msgctxt "Pattern description"
+msgid "A business homepage pattern."
+msgstr "ビジネスホームページのパターン。"
 
 #. Author of the theme
 #: style.css

@@ -1,0 +1,485 @@
+/*
+ * Mokisu Theme Animations & Effects
+ * 1999年のノスタルジックな雰囲気を演出するアニメーション
+ */
+
+/* Loading Animations */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes fadeInRight {
+    from {
+        opacity: 0;
+        transform: translateX(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes scaleIn {
+    from {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* 1999 Retro Effects */
+@keyframes glitch {
+    0% { transform: translateX(0); }
+    10% { transform: translateX(-2px); }
+    20% { transform: translateX(2px); }
+    30% { transform: translateX(-1px); }
+    40% { transform: translateX(1px); }
+    50% { transform: translateX(-1px); }
+    60% { transform: translateX(1px); }
+    70% { transform: translateX(0); }
+    100% { transform: translateX(0); }
+}
+
+@keyframes scanlines {
+    0% { background-position: 0 0; }
+    100% { background-position: 0 20px; }
+}
+
+@keyframes crt-flicker {
+    0% { opacity: 1; }
+    98% { opacity: 1; }
+    99% { opacity: 0.98; }
+    100% { opacity: 1; }
+}
+
+/* Character Showcase Animations */
+@keyframes characterFloat {
+    0%, 100% { transform: translateY(0px) scale(1); }
+    50% { transform: translateY(-10px) scale(1.02); }
+}
+
+@keyframes characterGlow {
+    0%, 100% { 
+        box-shadow: 0 0 20px rgba(255, 140, 105, 0.3);
+        filter: brightness(1);
+    }
+    50% { 
+        box-shadow: 0 0 30px rgba(255, 140, 105, 0.6);
+        filter: brightness(1.1);
+    }
+}
+
+/* Text Effects */
+@keyframes typewriter {
+    from { width: 0; }
+    to { width: 100%; }
+}
+
+@keyframes blinkCursor {
+    0%, 50% { border-right-color: var(--sunset-orange); }
+    51%, 100% { border-right-color: transparent; }
+}
+
+@keyframes textGlow {
+    0%, 100% { text-shadow: 0 0 10px rgba(255, 140, 105, 0.5); }
+    50% { text-shadow: 0 0 20px rgba(255, 140, 105, 0.8); }
+}
+
+/* Interactive Elements */
+@keyframes buttonPulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+    100% { transform: scale(1); }
+}
+
+@keyframes cardHover {
+    0% { 
+        transform: translateY(0) rotateX(0);
+        box-shadow: 0 4px 15px rgba(139, 69, 19, 0.2);
+    }
+    100% { 
+        transform: translateY(-8px) rotateX(2deg);
+        box-shadow: 0 15px 40px rgba(139, 69, 19, 0.3);
+    }
+}
+
+/* Background Animations */
+@keyframes parallaxFloat {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-20px); }
+}
+
+@keyframes sakuraPetal {
+    0% {
+        transform: translateY(-100vh) rotate(0deg);
+        opacity: 0;
+    }
+    10% {
+        opacity: 1;
+    }
+    90% {
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(100vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+@keyframes timelineProgress {
+    from { width: 0%; }
+    to { width: 100%; }
+}
+
+/* News Ticker */
+@keyframes marquee {
+    0% { transform: translateX(100%); }
+    100% { transform: translateX(-100%); }
+}
+
+/* Loading Spinner */
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* Utility Animation Classes */
+.animate-fadeInUp {
+    animation: fadeInUp 0.8s ease-out forwards;
+}
+
+.animate-fadeInDown {
+    animation: fadeInDown 0.8s ease-out forwards;
+}
+
+.animate-fadeInLeft {
+    animation: fadeInLeft 0.8s ease-out forwards;
+}
+
+.animate-fadeInRight {
+    animation: fadeInRight 0.8s ease-out forwards;
+}
+
+.animate-scaleIn {
+    animation: scaleIn 0.6s ease-out forwards;
+}
+
+.animate-delay-1 {
+    animation-delay: 0.2s;
+}
+
+.animate-delay-2 {
+    animation-delay: 0.4s;
+}
+
+.animate-delay-3 {
+    animation-delay: 0.6s;
+}
+
+.animate-delay-4 {
+    animation-delay: 0.8s;
+}
+
+/* Hover Effects */
+.hover-lift {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.hover-lift:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(139, 69, 19, 0.3);
+}
+
+.hover-glow {
+    transition: all 0.3s ease;
+}
+
+.hover-glow:hover {
+    animation: characterGlow 2s ease-in-out infinite;
+}
+
+.hover-pulse {
+    transition: all 0.3s ease;
+}
+
+.hover-pulse:hover {
+    animation: buttonPulse 1s ease-in-out infinite;
+}
+
+/* Character Specific Animations */
+.character-entrance-sanako {
+    animation: fadeInLeft 1s ease-out 0.2s forwards;
+    opacity: 0;
+}
+
+.character-entrance-kou {
+    animation: fadeInRight 1s ease-out 0.4s forwards;
+    opacity: 0;
+}
+
+.character-entrance-misuzu {
+    animation: fadeInUp 1s ease-out 0.6s forwards;
+    opacity: 0;
+}
+
+.character-entrance-momoko {
+    animation: scaleIn 1s ease-out 0.8s forwards;
+    opacity: 0;
+}
+
+.character-entrance-kanna {
+    animation: fadeInDown 1s ease-out 1s forwards;
+    opacity: 0;
+}
+
+.character-entrance-miyo {
+    animation: fadeInLeft 1s ease-out 1.2s forwards;
+    opacity: 0;
+}
+
+/* Background Effects */
+.retro-scanlines {
+    position: relative;
+    overflow: hidden;
+}
+
+.retro-scanlines::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: repeating-linear-gradient(
+        0deg,
+        rgba(0, 0, 0, 0.03),
+        rgba(0, 0, 0, 0.03) 1px,
+        transparent 1px,
+        transparent 2px
+    );
+    animation: scanlines 0.1s linear infinite;
+    pointer-events: none;
+}
+
+.crt-effect {
+    position: relative;
+}
+
+.crt-effect::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: radial-gradient(ellipse at center, transparent 40%, rgba(0,0,0,0.1) 100%);
+    pointer-events: none;
+    animation: crt-flicker 3s ease-in-out infinite;
+}
+
+/* Typewriter Effect */
+.typewriter {
+    overflow: hidden;
+    border-right: 3px solid var(--sunset-orange);
+    white-space: nowrap;
+    animation: 
+        typewriter 3s steps(40) 1s forwards,
+        blinkCursor 1s step-end infinite;
+    width: 0;
+}
+
+/* Parallax Layers */
+.parallax-layer {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    will-change: transform;
+}
+
+.parallax-layer-1 {
+    animation: parallaxFloat 20s ease-in-out infinite;
+}
+
+.parallax-layer-2 {
+    animation: parallaxFloat 15s ease-in-out infinite 5s;
+}
+
+.parallax-layer-3 {
+    animation: parallaxFloat 25s ease-in-out infinite 10s;
+}
+
+/* Floating Particles */
+.floating-particles {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    pointer-events: none;
+}
+
+.particle {
+    position: absolute;
+    width: 4px;
+    height: 4px;
+    background: var(--sunset-pink);
+    border-radius: 50%;
+    animation: sakuraPetal 10s linear infinite;
+    opacity: 0;
+}
+
+.particle:nth-child(1) { left: 10%; animation-delay: 0s; }
+.particle:nth-child(2) { left: 20%; animation-delay: 2s; }
+.particle:nth-child(3) { left: 30%; animation-delay: 4s; }
+.particle:nth-child(4) { left: 40%; animation-delay: 6s; }
+.particle:nth-child(5) { left: 50%; animation-delay: 8s; }
+.particle:nth-child(6) { left: 60%; animation-delay: 1s; }
+.particle:nth-child(7) { left: 70%; animation-delay: 3s; }
+.particle:nth-child(8) { left: 80%; animation-delay: 5s; }
+.particle:nth-child(9) { left: 90%; animation-delay: 7s; }
+
+/* Timeline Animation */
+.timeline-progress {
+    position: relative;
+    height: 3px;
+    background: var(--sepia-medium);
+    border-radius: 2px;
+    overflow: hidden;
+}
+
+.timeline-progress::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    background: linear-gradient(90deg, var(--sunset-orange), var(--sunset-pink));
+    border-radius: 2px;
+    animation: timelineProgress 3s ease-out forwards;
+}
+
+/* Image Reveal Effects */
+.image-reveal {
+    position: relative;
+    overflow: hidden;
+}
+
+.image-reveal::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, var(--sunset-orange), transparent);
+    animation: imageReveal 2s ease-out forwards;
+    z-index: 2;
+}
+
+@keyframes imageReveal {
+    0% { left: -100%; }
+    100% { left: 100%; }
+}
+
+/* Text Reveal Animation */
+.text-reveal {
+    position: relative;
+    overflow: hidden;
+}
+
+.text-reveal::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 100%;
+    height: 100%;
+    background: var(--sunset-orange);
+    animation: textReveal 1.5s cubic-bezier(0.77, 0, 0.175, 1) forwards;
+}
+
+@keyframes textReveal {
+    0% { width: 100%; }
+    100% { width: 0%; }
+}
+
+/* Button Animations */
+.btn-animated {
+    position: relative;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.btn-animated::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 0;
+    height: 0;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    transition: all 0.6s ease;
+}
+
+.btn-animated:hover::before {
+    width: 300px;
+    height: 300px;
+}
+
+/* Accessibility - Respect prefers-reduced-motion */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+    
+    .parallax-layer,
+    .particle,
+    .floating-particles {
+        animation: none !important;
+    }
+    
+    .typewriter {
+        animation: none !important;
+        width: 100% !important;
+        border-right: none !important;
+    }
+}

@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YouTube Subscriber Counter</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+            background-color: #ffeb3b;
+        }
+        
+        .container {
+            text-align: center;
+            padding: 20px;
+            max-width: 500px;
+            width: 100%;
+        }
+        
+        .youtube-logo {
+            width: 120px;
+            margin-bottom: 10px;
+        }
+        
+        .channel-text {
+            font-size: 16px;
+            margin-bottom: 20px;
+        }
+        
+        .current-subscribers {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-bottom: 5px;
+            font-size: 24px;
+        }
+        
+        .current-subscribers .label {
+            margin-right: 10px;
+        }
+        
+        .current-subscribers .count {
+            font-size: 48px;
+            font-weight: bold;
+        }
+        
+        .arrow {
+            font-size: 36px;
+            margin: 5px 0;
+        }
+        
+        .target-subscribers {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-bottom: 30px;
+            font-size: 24px;
+        }
+        
+        .target-subscribers .label {
+            margin-right: 10px;
+        }
+        
+        .target-subscribers .count {
+            font-size: 48px;
+            font-weight: bold;
+        }
+        
+        .divider {
+            height: 1px;
+            background-color: rgba(0, 0, 0, 0.2);
+            margin: 10px 0 20px 0;
+            width: 100%;
+        }
+        
+        .character {
+            width: 80px;
+            margin-right: 20px;
+        }
+        
+        .message-box {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        
+        .message {
+            background-color: white;
+            padding: 15px 30px;
+            border-radius: 50px;
+            font-size: 20px;
+            display: inline-block;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <img src="https://www.youtube.com/about/static/svgs/icons/brand-resources/YouTube-logo-full_color_light.svg" alt="YouTube Logo" class="youtube-logo">
+        <p class="channel-text">?????????</p>
+        
+        <div class="current-subscribers">
+            <span class="label">??</span>
+            <span class="count" id="current-count">78</span>
+            <span>?</span>
+        </div>
+        
+        <div class="arrow">?</div>
+        
+        <div class="target-subscribers">
+            <span class="label">??</span>
+            <span class="count" id="target-count">79</span>
+            <span>?</span>
+        </div>
+        
+        <div class="divider"></div>
+        
+        <div class="message-box">
+            <svg class="character" viewBox="0 0 100 100">
+                <circle cx="50" cy="50" r="45" fill="white" stroke="black" stroke-width="2" />
+                <circle cx="35" cy="40" r="10" fill="white" stroke="black" stroke-width="2" />
+                <circle cx="65" cy="40" r="10" fill="white" stroke="black" stroke-width="2" />
+                <circle cx="35" cy="40" r="5" fill="black" />
+                <circle cx="65" cy="40" r="5" fill="black" />
+            </svg>
+            <div class="message">??1?????</div>
+        </div>
+    </div>
+
+    <script>
+        // YouTube API?????????????????????
+        function getSubscriberCount(apiKey, channelId) {
+            // ????????????????????API??????????
+            // const url = `https://www.googleapis.com/youtube/v3/channels?part=statistics&id=${channelId}&key=${apiKey}`;
+            
+            // ???????API??????????78?????
+            return new Promise((resolve) => {
+                setTimeout(() => {
+                    resolve(78);
+                }, 500);
+            });
+        }
+
+        // ????????????
+        async function initApp() {
+            // ????????????????????????
+            // const API_KEY = '????YouTube API??';
+            // const CHANNEL_ID = '?????????ID';
+            
+            try {
+                // ????????????
+                const subscriberCount = await getSubscriberCount(/* API_KEY, CHANNEL_ID */);
+                
+                // ??????????
+                document.getElementById('current-count').textContent = subscriberCount;
+                
+                // ?????????+1????
+                document.getElementById('target-count').textContent = subscriberCount + 1;
+            } catch (error) {
+                console.error('Error fetching subscriber count:', error);
+            }
+        }
+
+        // ????????????????????
+        window.addEventListener('DOMContentLoaded', initApp);
+    </script>
+</body>
+</html>

@@ -1,6 +1,146 @@
 /*
-Theme Name: pikupikutai
-Description: ぴくぴく隊用のテーマ
-Version: 1.0.0.
-Author: Nachi KUROBE
+Theme Name: ぴくぴく隊
+Theme URI: https://pikupikutai.com/
+Author: ぴくぴく隊開発第一部
+Author URI: https://pikupikutai.com/
+Description: 「ぴくぴく隊」の公式サイト用に開発されたカスタムWordPressテーマです。明るい黄色をベースにしたポップなデザインで、バンドの個性を表現しています。トップページにはバンドのYouTubeチャンネル登録者数や最新のライブ情報・ニュースを表示するセクションがあり、バンド活動の最新情報を訪問者に届けることができます。
+Requires at least: 5.9
+Tested up to: 6.7
+Requires PHP: 7.4
+Version: 1.0
+License: Proprietary
+License URI: -
+Text Domain: pikupikutai
+Tags: one-column, custom-colors, custom-menu, custom-logo, featured-images, full-site-editing, accessibility-ready, music, band, yellow
 */
+
+/*
+* Base styles
+*/
+body {
+    font-family: 'Zen Maru Gothic', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #ffffff;
+    color: #000000;
+ }
+ 
+ /* Focus styles */
+ :where(*:focus) {
+    outline-width: 2px;
+    outline-style: solid;
+    outline-color: #000000;
+ }
+ 
+ /* Link styles */
+ a {
+    text-decoration-thickness: 1px !important;
+    text-underline-offset: 0.1em;
+    color: #000000;
+    transition: opacity 0.3s ease;
+ }
+ 
+ a:hover {
+    opacity: 0.8;
+ }
+ 
+ /* Header styles */
+ #header_container {
+    display: flex;
+    position: relative;
+    width: 100%;
+    height: auto;
+    min-height: 85px;
+    padding: 10px 4%;
+    overflow: visible;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    background: #ffffff;
+ }
+ 
+ .header-link span {
+    font-family: 'Erica One', cursive;
+    letter-spacing: -1px;
+    font-weight: normal;
+ }
+ 
+ /* Footer styles */
+ #footer {
+    background-color: #ffffff;
+    padding: 20px 0;
+ }
+ 
+ .footer-link span {
+    font-family: 'Erica One', cursive;
+    letter-spacing: -1px;
+    font-weight: normal;
+ }
+ 
+ /* Home styles */
+ #info-section-container {
+    background-color: #FFED00;
+    padding: 40px 0 60px;
+ }
+ 
+ .info-section h2 {
+    font-family: 'Erica One', cursive;
+    font-size: 36px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    letter-spacing: -1px;
+ }
+ 
+ .info-item h3 {
+    font-family: 'Zen Maru Gothic', sans-serif;
+    font-size: 18px;
+    font-weight: bold;
+ }
+ 
+ /* Scroll to top button */
+ #scroll-to-top-button {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 50px;
+    height: 50px;
+    background-color: #FFED00;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    z-index: 1000;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    border: 1px solid #000;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s, visibility 0.3s;
+ }
+ 
+ #scroll-to-top-button:hover {
+    background-color: #FFE200;
+ }
+ 
+ /*
+ * Responsive styles
+ */
+ @media screen and (max-width: 768px) {
+    #header_container {
+        justify-content: space-between;
+        padding: 10px 4%;
+    }
+    
+    .header-links-container {
+        display: none;
+    }
+    
+    #social-icons-container {
+        display: none;
+    }
+ }
+ 
+ /* Progressive enhancement */
+ h1, h2, h3, h4, h5, h6, blockquote, caption, figcaption, p {
+    text-wrap: pretty;
+ }

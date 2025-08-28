@@ -1,0 +1,395 @@
+/*
+Theme Name: Mokisu Official Theme
+Description: 恋愛シミュレーションゲーム「モーキス」公式サイトテーマ - 1999年の記憶に浸る、郷愁と青春のデジタル体験
+Author: Mokisu Development Team
+Version: 1.0.0
+Text Domain: mokisu
+*/
+
+/* Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 16px;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'ヒラギノ角ゴ Pro W3', 'Hiragino Kaku Gothic Pro', 'メイリオ', 'Meiryo', sans-serif;
+    line-height: 1.6;
+    color: #4a4a4a;
+    background: linear-gradient(135deg, #faf0e6 0%, #f5deb3 100%);
+    overflow-x: hidden;
+}
+
+/* 1999 Nostalgic Color Palette */
+:root {
+    --sepia-light: #faf0e6;
+    --sepia-medium: #f5deb3;
+    --sepia-dark: #daa520;
+    --sunset-orange: #ff8c69;
+    --sunset-pink: #ffc0cb;
+    --sunset-purple: #dda0dd;
+    --retro-blue: #87ceeb;
+    --warm-brown: #8b4513;
+    --soft-yellow: #fffacd;
+    --nostalgic-gray: #696969;
+}
+
+/* Typography */
+h1, h2, h3, h4, h5, h6 {
+    font-weight: 600;
+    margin-bottom: 1rem;
+    color: var(--warm-brown);
+}
+
+h1 {
+    font-size: 2.5rem;
+    text-shadow: 2px 2px 4px rgba(139, 69, 19, 0.3);
+}
+
+h2 {
+    font-size: 2rem;
+}
+
+h3 {
+    font-size: 1.5rem;
+}
+
+p {
+    margin-bottom: 1rem;
+    color: var(--nostalgic-gray);
+}
+
+a {
+    color: var(--sunset-orange);
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+a:hover {
+    color: var(--sunset-pink);
+    text-shadow: 1px 1px 2px rgba(255, 140, 105, 0.5);
+}
+
+/* Header Styles */
+.site-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+    background: linear-gradient(90deg, rgba(250, 240, 230, 0.95) 0%, rgba(245, 222, 179, 0.95) 100%);
+    backdrop-filter: blur(10px);
+    border-bottom: 2px solid var(--sepia-dark);
+    padding: 1rem 0;
+    transition: all 0.3s ease;
+}
+
+.site-header.scrolled {
+    padding: 0.5rem 0;
+    box-shadow: 0 4px 20px rgba(139, 69, 19, 0.2);
+}
+
+.header-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.site-logo {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: var(--warm-brown);
+    text-decoration: none;
+    text-shadow: 2px 2px 4px rgba(139, 69, 19, 0.3);
+}
+
+/* Navigation */
+.main-navigation ul {
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+}
+
+.main-navigation a {
+    color: var(--warm-brown);
+    font-weight: 500;
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.main-navigation a:hover {
+    background: linear-gradient(135deg, var(--sunset-pink), var(--sunset-purple));
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(255, 140, 105, 0.3);
+}
+
+/* Main Content Area */
+.site-content {
+    margin-top: 80px;
+    min-height: calc(100vh - 80px);
+}
+
+/* Container */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+
+/* Button Styles */
+.btn {
+    display: inline-block;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 25px;
+    font-size: 1rem;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, var(--sunset-orange), var(--sunset-pink));
+    color: white;
+    box-shadow: 0 4px 15px rgba(255, 140, 105, 0.3);
+}
+
+.btn-primary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(255, 140, 105, 0.4);
+    color: white;
+}
+
+.btn-secondary {
+    background: linear-gradient(135deg, var(--retro-blue), var(--sunset-purple));
+    color: white;
+}
+
+.btn-secondary:hover {
+    transform: translateY(-3px);
+    color: white;
+}
+
+/* Card Styles */
+.card {
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 15px;
+    padding: 2rem;
+    margin-bottom: 2rem;
+    box-shadow: 0 8px 32px rgba(139, 69, 19, 0.1);
+    border: 1px solid rgba(139, 69, 19, 0.1);
+    backdrop-filter: blur(10px);
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 40px rgba(139, 69, 19, 0.2);
+}
+
+/* Character Grid */
+.character-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin: 2rem 0;
+}
+
+.character-card {
+    position: relative;
+    overflow: hidden;
+}
+
+.character-card img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+}
+
+.character-card:hover img {
+    transform: scale(1.05);
+}
+
+.character-info {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: linear-gradient(transparent, rgba(139, 69, 19, 0.9));
+    color: white;
+    padding: 1rem;
+    transform: translateY(100%);
+    transition: all 0.3s ease;
+}
+
+.character-card:hover .character-info {
+    transform: translateY(0);
+}
+
+/* Animation Classes */
+.fade-in {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.8s ease;
+}
+
+.fade-in.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.parallax {
+    transform: translateZ(0);
+    will-change: transform;
+}
+
+/* Time-based Background Changes */
+body.morning {
+    background: linear-gradient(135deg, #fffacd 0%, #f0e68c 100%);
+}
+
+body.day {
+    background: linear-gradient(135deg, #faf0e6 0%, #f5deb3 100%);
+}
+
+body.evening {
+    background: linear-gradient(135deg, #ff8c69 0%, #ffc0cb 100%);
+}
+
+body.night {
+    background: linear-gradient(135deg, #2f4f4f 0%, #191970 100%);
+}
+
+body.night {
+    color: #f5f5f5;
+}
+
+body.night .card {
+    background: rgba(47, 79, 79, 0.9);
+    color: #f5f5f5;
+}
+
+/* Mobile Navigation */
+.mobile-menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    color: var(--warm-brown);
+    cursor: pointer;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .header-container {
+        padding: 0 1rem;
+    }
+    
+    .mobile-menu-toggle {
+        display: block;
+    }
+    
+    .main-navigation {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: var(--sepia-light);
+        box-shadow: 0 4px 20px rgba(139, 69, 19, 0.2);
+    }
+    
+    .main-navigation.active {
+        display: block;
+    }
+    
+    .main-navigation ul {
+        flex-direction: column;
+        gap: 0;
+        padding: 1rem 0;
+    }
+    
+    .main-navigation a {
+        display: block;
+        padding: 1rem 2rem;
+        border-radius: 0;
+    }
+    
+    .container {
+        padding: 0 1rem;
+    }
+    
+    h1 {
+        font-size: 2rem;
+    }
+    
+    .character-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Loading Animation */
+.loading {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: var(--sepia-light);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+    transition: opacity 0.5s ease;
+}
+
+.loading.hidden {
+    opacity: 0;
+    pointer-events: none;
+}
+
+.spinner {
+    width: 50px;
+    height: 50px;
+    border: 3px solid var(--sepia-medium);
+    border-top: 3px solid var(--sunset-orange);
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
+/* Focus Styles */
+a:focus,
+button:focus {
+    outline: 2px solid var(--sunset-orange);
+    outline-offset: 2px;
+}
