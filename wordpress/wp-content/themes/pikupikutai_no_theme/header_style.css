@@ -1,0 +1,311 @@
+	.mediaViewInfo {
+		--web-view-name: HOME;
+		--web-view-id: HOME;
+		--web-scale-on-resize: true;
+		--web-enable-deep-linking: true;
+	}
+	:root {
+		--web-view-ids: HOME;
+	}
+	* {
+		margin: 0;
+		padding: 0;
+		box-sizing: border-box;
+		border: none;
+	}
+	#HOME {
+		position: absolute;
+		width: 1920px;
+		height: 4312px;
+		overflow: hidden;
+		cursor: pointer;
+		--web-view-name: HOME;
+		--web-view-id: HOME;
+		--web-scale-on-resize: true;
+		--web-enable-deep-linking: true;
+	}
+	@keyframes slide-right {
+	
+		0% {
+			transform: translateX(-100%);
+		}
+	
+	}
+	@keyframes fadein {
+	
+		0% {
+			opacity: 0;
+		}
+		100% {
+			opacity: 1;
+		}
+	
+	}
+	@keyframes slide-left {
+	
+		0% {
+			transform: translateX(100%);
+		}
+	
+	}
+
+	#header_container {
+		position: absolute;
+		width: 100%;
+		height: 115px;
+		left: 0px;
+		top: 0px;
+		overflow: visible;
+	}
+	#header_rectangle {
+		fill: rgba(255,255,255,1);
+	}
+	.header_rectangle {
+		position: absolute;
+		overflow: visible;
+		width: 100%;
+		height: 109px;
+		left: 0px;
+		top: 0px;
+	}
+	#iconPikupikutai {
+		position: absolute;
+		width: 162px;
+		height: 81px;
+		left: 4%;
+		top: 29px;
+		overflow: visible;
+	}
+	#header_link_music {
+		border: 0;
+		left: 37.7%;
+		top: 54px;
+		position: absolute;
+		overflow: visible;
+		width: 141px;
+		white-space: nowrap;
+		--web-animation: fadein 1s ease-in;
+		--web-action-type: page;
+		--web-action-target: LIVE__1.html;
+		cursor: pointer;
+		text-align: left;
+		font-family: A P-OTF Manpukumaru Min2;
+		font-style: normal;
+		font-weight: normal;
+		font-size: 25px;
+		color: rgba(0,0,0,1);
+	}
+	#aex {
+		border: 0;
+		left: 22.9%;
+		top: 54px;
+		position: absolute;
+		overflow: visible;
+		width: 128px;
+		white-space: nowrap;
+		text-align: left;
+		font-family: A P-OTF Manpukumaru Min2;
+		font-style: normal;
+		font-weight: normal;
+		font-size: 25px;
+		color: rgba(0,0,0,1);
+	}
+	#aey {
+		border: 0;
+		left: 31.2%;
+		top: 54px;
+		position: absolute;
+		overflow: visible;
+		width: 95px;
+		white-space: nowrap;
+		--web-animation: fadein 1s ease-in;
+		--web-action-type: page;
+		--web-action-target: LIVE.html;
+		cursor: pointer;
+		text-align: left;
+		font-family: A P-OTF Manpukumaru Min2;
+		font-style: normal;
+		font-weight: normal;
+		font-size: 25px;
+		color: rgba(0,0,0,1);
+	}
+	#aez {
+		border: 0;
+		left: 46.6%;
+		top: 54px;
+		position: absolute;
+		overflow: visible;
+		width: 153px;
+		white-space: nowrap;
+		text-align: left;
+		font-family: A P-OTF Manpukumaru Min2;
+		font-style: normal;
+		font-weight: normal;
+		font-size: 25px;
+		color: rgba(0,0,0,1);
+	}
+	#afa {
+		border: 0;
+		left: 56.1%;
+		top: 54px;
+		position: absolute;
+		overflow: visible;
+		width: 125px;
+		white-space: nowrap;
+		text-align: left;
+		font-family: A P-OTF Manpukumaru Min2;
+		font-style: normal;
+		font-weight: normal;
+		font-size: 25px;
+		color: rgba(0,0,0,1);
+	}
+	#afb {
+		border: 0;
+		left: 63.75%;
+		top: 54px;
+		position: absolute;
+		overflow: visible;
+		width: 205px;
+		white-space: nowrap;
+		text-align: left;
+		font-family: A P-OTF Manpukumaru Min2;
+		font-style: normal;
+		font-weight: normal;
+		font-size: 25px;
+		color: rgba(0,0,0,1);
+	}
+	#afc {
+		position: absolute;
+		width: 145.469px;
+		height: 20px;
+		left: 78.2%;
+		top: 62px;
+		overflow: visible;
+	}
+	#afd {
+		position: absolute;
+		width: 20px;
+		height: 20px;
+		left: 47.5px;
+		top: 0px;
+		overflow: visible;
+	}
+	#icon_instagram {
+		position: absolute;
+		width: 20px;
+		height: 20px;
+		left: 0px;
+		top: 0px;
+		overflow: visible;
+	}
+	#aff {
+		position: absolute;
+		width: 28.29px;
+		height: 20px;
+		left: 0px;
+		top: 0px;
+		overflow: visible;
+	}
+	#afg {
+		position: absolute;
+		width: 28.29px;
+		height: 20px;
+		left: 0px;
+		top: 0px;
+		overflow: visible;
+	}
+	#afh {
+		fill: rgba(0,0,0,1);
+	}
+	.afh {
+		overflow: visible;
+		position: absolute;
+		width: 21.95px;
+		height: 20px;
+		left: 86.40px;
+		top: 0px;
+		transform: matrix(1,0,0,1,0,0);
+	}
+	#afi {
+		position: absolute;
+		width: 17.36px;
+		height: 20px;
+		left: 127.474px;
+		top: 0px;
+		overflow: visible;
+	}
+	#afj {
+		position: absolute;
+		width: 17.36px;
+		height: 20px;
+		left: 0px;
+		top: 0px;
+		overflow: visible;
+	}
+	#afk {
+		fill: rgba(0,0,0,1);
+	}
+	.afk {
+		position: absolute;
+		overflow: visible;
+		width: 83.3px;
+		height: 4px;
+		left: 22.6%;
+		top: 90px;
+	}
+	#header_sectionline {
+		fill: rgba(0,0,0,1);
+	}
+	.header_sectionline {
+		position: absolute;
+		overflow: visible;
+		width: 100%;
+		height: 6px;
+		left: 0px;
+		top: 109px;
+	}
+	#afm {
+		position: absolute;
+		width: 46px;
+		height: 34px;
+		left: 93.3%;
+		top: 55px;
+		overflow: visible;
+		cursor: pointer;
+		--web-animation: slide-left 0.4000000059604645s snap forwards;
+		--web-action-type: page;
+		--web-action-target: MENU.html;
+	}
+	#afn {
+		fill: rgba(0,0,0,1);
+	}
+	.afn {
+		position: absolute;
+		overflow: visible;
+		width: 46px;
+		height: 6px;
+		left: 0px;
+		top: 0px;
+	}
+	#afo {
+		fill: rgba(0,0,0,1);
+	}
+	.afo {
+		position: absolute;
+		overflow: visible;
+		width: 46px;
+		height: 6px;
+		left: 0px;
+		top: 14px;
+	}
+	#afp {
+		fill: rgba(0,0,0,1);
+	}
+	.afp {
+		position: absolute;
+		overflow: visible;
+		width: 46px;
+		height: 6px;
+		left: 0px;
+		top: 28px;
+	}

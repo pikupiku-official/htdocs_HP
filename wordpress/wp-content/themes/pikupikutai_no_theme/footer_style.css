@@ -1,0 +1,217 @@
+	.mediaViewInfo {
+		--web-view-name: HOME;
+		--web-view-id: HOME;
+		--web-scale-on-resize: true;
+		--web-enable-deep-linking: true;
+	}
+	:root {
+		--web-view-ids: HOME;
+	}
+	* {
+		margin: 0;
+		padding: 0;
+		box-sizing: border-box;
+		border: none;
+	}
+	#HOME {
+		position: absolute;
+		width: 1920px;
+		height: 4312px;
+		overflow: hidden;
+		cursor: pointer;
+		--web-view-name: HOME;
+		--web-view-id: HOME;
+		--web-scale-on-resize: true;
+		--web-enable-deep-linking: true;
+	}
+	@keyframes slide-right {
+	
+		0% {
+			transform: translateX(-100%);
+		}
+	
+	}
+	@keyframes fadein {
+	
+		0% {
+			opacity: 0;
+		}
+		100% {
+			opacity: 1;
+		}
+	
+	}
+	@keyframes slide-left {
+	
+		0% {
+			transform: translateX(100%);
+		}
+	
+	}
+
+	#aan {
+		position: absolute;
+		width: 1920px;
+		height: 626px;
+		left: 0px;
+		top: 3684px;
+		overflow: visible;
+	}
+
+	#aao {
+		fill: rgba(255,255,255,1);
+	}
+	.aao {
+		overflow: visible;
+		position: absolute;
+		width: 1920px;
+		height: 626px;
+		left: 0px;
+		top: 0px;
+		transform: matrix(1,0,0,1,0,0);
+	}
+	#aap {
+		position: absolute;
+		width: 1403.761px;
+		height: 450px;
+		left: 228px;
+		top: 129px;
+		overflow: visible;
+	}
+	#aaq {
+		position: absolute;
+		width: 272.74px;
+		height: 38.862px;
+		left: 1131.021px;
+		top: 155px;
+		overflow: visible;
+	}
+	#aar {
+		position: absolute;
+		width: 38.759px;
+		height: 38.862px;
+		left: 89px;
+		top: 0px;
+		overflow: visible;
+	}
+	#aas {
+		position: absolute;
+		width: 38.759px;
+		height: 38.862px;
+		left: 0px;
+		top: 0px;
+		overflow: visible;
+	}
+	#aat {
+		position: absolute;
+		width: 54.963px;
+		height: 38.862px;
+		left: 0px;
+		top: 0px;
+		overflow: visible;
+	}
+	#aau {
+		position: absolute;
+		width: 54.963px;
+		height: 38.862px;
+		left: 0px;
+		top: 0px;
+		overflow: visible;
+	}
+	#aav {
+		fill: rgba(0,0,0,1);
+	}
+	.aav {
+		overflow: visible;
+		position: absolute;
+		width: 42.645px;
+		height: 38.862px;
+		left: 162px;
+		top: 0px;
+		transform: matrix(1,0,0,1,0,0);
+	}
+	#aaw {
+		position: absolute;
+		width: 33.74px;
+		height: 38.862px;
+		left: 239px;
+		top: 0px;
+		overflow: visible;
+	}
+	#aax {
+		position: absolute;
+		width: 33.74px;
+		height: 38.862px;
+		left: 0px;
+		top: 0px;
+		overflow: visible;
+	}
+	#aay {
+		position: absolute;
+		width: 359.021px;
+		height: 160px;
+		left: 0px;
+		top: 95px;
+		overflow: visible;
+	}
+	#aaz {
+		position: absolute;
+		width: 359.021px;
+		height: 93.883px;
+		left: 0px;
+		top: 0px;
+		overflow: visible;
+	}
+	#aba {
+		position: absolute;
+		width: 359.021px;
+		height: 93.884px;
+		left: 0px;
+		top: 0px;
+		overflow: visible;
+	}
+	#abb {
+		border: 0;
+		left: 2px;
+		top: 122px;
+		position: absolute;
+		overflow: visible;
+		width: 356px;
+		white-space: nowrap;
+		text-align: left;
+		font-family: A P-OTF Manpukumaru Min2;
+		font-style: normal;
+		font-weight: normal;
+		font-size: 34px;
+		color: rgba(0,0,0,1);
+	}
+	#abc {
+		border: 0;
+		left: 532px;
+		top: 0px;
+		position: absolute;
+		overflow: visible;
+		width: 200px;
+		white-space: nowrap;
+		text-align: left;
+		font-family: A P-OTF Manpukumaru Min2;
+		font-style: normal;
+		font-weight: normal;
+		font-size: 40px;
+		color: rgba(0,0,0,1);
+	}
+	#abd {
+		border: 0;
+		left: 766px;
+		top: 0px;
+		position: absolute;
+		overflow: visible;
+		width: 222px;
+		white-space: nowrap;
+		text-align: left;
+		font-family: A P-OTF Manpukumaru Min2;
+		font-style: normal;
+		font-weight: normal;
+		font-size: 40px;
+		color: rgba(0,0,0,1);
+	}
